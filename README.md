@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-harish03b/harish03b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Harish Thakre.
 
 Here are some ideas to get you started:
 
